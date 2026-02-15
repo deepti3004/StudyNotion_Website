@@ -10,7 +10,7 @@
 	"keywords": [
 		"studynotion-backend"
 	],
-	"author": "Indresh Kumar Jaiswal",
+	"author": "Deepti Singh",
 	"license": "ISC",
 	"dependencies": {
 		"bcrypt": "^5.1.1",
